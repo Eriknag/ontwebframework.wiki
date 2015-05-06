@@ -1,5 +1,3 @@
-# Technische details framework
-
 Hier staat het technisch ontwerp van het framework beschreven. 
 
 ##Algemeen
